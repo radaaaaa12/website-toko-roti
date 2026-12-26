@@ -1,5 +1,5 @@
 const products = [
-  {id:1,name:"Roti Cokelat",category:"Roti",price:12000,image:"image:"https://images.unsplash.com/photo-1608198093002-ad4e005484f3?w=700"},
+  {id:1,name:"Roti Cokelat",category:"Roti",price:12000,image:"https://images.unsplash.com/photo-1608198093002-ad4e005484f3?w=700"},
   {id:2,name:"Croissant Butter",category:"Pastry",price:18000,image:"https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=700&q=80"},
   {id:3,name:"Donat Glaze",category:"Kue",price:10000,image:"https://images.unsplash.com/photo-1551024506-0bc0c1a4b6d4?auto=format&fit=crop&w=700&q=80"},
   {id:4,name:"Roti Gandum",category:"Roti",price:15000,image:"https://images.unsplash.com/photo-1589367920969-ab8e050bbb04?auto=format&fit=crop&w=700&q=80"},
