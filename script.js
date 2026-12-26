@@ -1,7 +1,7 @@
 const products = [
-  {id:1,name:"Roti Abon Ayam",category:"Roti",price:12000,image:"OIP.jpg"},
+  {id:1,name:"Roti Abon Ayam",category:"Roti",price:12000,image:"OIP.jpg""},
   {id:2,name:"Croissant Butter",category:"Pastry",price:18000,image:"https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=700&q=80"},
-  {id:3,name:"Donat Glaze",category:"Kue",price:10000,image:"https://images.unsplash.com/photo-1551024506-0bc0c1a4b6d4?auto=format&fit=crop&w=700&q=80"},
+  {id:3,name:"Donat Glaze",category:"Kue",price:10000,image:"OIP (30).jpg""},
   {id:4,name:"Roti Gandum",category:"Roti",price:15000,image:"https://images.unsplash.com/photo-1589367920969-ab8e050bbb04?auto=format&fit=crop&w=700&q=80"},
   {id:5,name:"Danish Stroberi",category:"Pastry",price:20000,image:"https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=700&q=80"},
   {id:6,name:"Brownies Cokelat",category:"Kue",price:25000,image:"https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=700&q=80"},
